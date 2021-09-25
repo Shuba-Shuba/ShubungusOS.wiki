@@ -1,1 +1,1 @@
-Welcome to the ShubungusOS wiki!
+Yes, I actually put the effort to make a github repository of a fake operating system for graphing calculators just for a stupid youtube joke.
