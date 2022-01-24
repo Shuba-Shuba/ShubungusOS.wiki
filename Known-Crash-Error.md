@@ -9,3 +9,8 @@ This error can occur when the program you are trying to run on ShubaOS is too su
 PENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENISPENIS...
 
 This error is extremely common when the graphing calculator running ShubungusOS is connected to a desktop that has been urinated on. You'd be surprised how often people complain to me about pissing on their PC and having stuff not work! As for how to avoid it, PLEASE STOP PISSING ON YOUR PC FOR FUCK SAKE; LIKE HOLY SHIT WHO THE FUCK DOES THAT?!?!?
+
+
+ERROR.FILE_NOT_FOUND_EXCEPTION: File "setup.shb" not found
+
+This error began appearing after the addition of the gag beans update to ShubungusOS (ShubaOS for short) in January of 2022. Upon startup, this error would be immediately printed. This is because the update removed setup.shb, a vital file for ShubaOS to function. Without it, it's almost impossible to use ShubungusOS. To fix the issue, you need to download the setup.shb file included on the source code page. Then, restart ShubaOS, and it should work as before.
