@@ -18,4 +18,4 @@ This error began appearing after the addition of the gag beans update to Shubung
 
 ERROR.UNKNOWN: Failed to load desktop.shb - ERROR CODE: _______
 
-desktop.shb is not included in the source code for ShubungusOS itself, but is used as part of the launcher for ShubungusOS. The file is (obviously) responsible for loading the desktop UI on boot. This specific error often prints out a unique 11-character string. If you launch ShubungusOS multiple time it will always print the same error code. Due to this being a result of the newest gag beans update, we are not 100% sure about the code's purpose. Maybe it is an ID of some sort?
+desktop.shb is not included in the source code for ShubungusOS itself, but is used as part of the launcher for ShubungusOS. The file is (obviously) responsible for loading the desktop UI on boot. This specific error often prints out a unique 11-character string. If you launch ShubungusOS multiple times it will always print the same error code. Due to this being a result of the latest gag beans update, we are not 100% sure about the code's purpose. Maybe it is an ID of some sort?
